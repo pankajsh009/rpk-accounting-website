@@ -2609,3 +2609,9 @@ p {
 .software-track .software-grid li{white-space:nowrap}
 @keyframes software-scroll{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media (prefers-reduced-motion: reduce){.software-track{animation:none}}
+
+/* Mobile cleanup: quicker first screen on phones */
+@media (max-width: 768px){
+  .utility-bar{display:none}
+  .season-banner-inner{padding-block:8px;font-size:.92rem}
+}

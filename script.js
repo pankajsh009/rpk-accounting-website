@@ -87,3 +87,38 @@ if (serviceType) {
 if (currentYear) {
   currentYear.textContent = String(new Date().getFullYear());
 }
+
+// Subtle scroll-reveal: existing sections/cards fade up as they enter view.
+(function () {
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || !("IntersectionObserver" in window)) return;
+  var targets = document.querySelectorAll(
+    ".hero-copy, .page-hero .site-container, .dashboard-card, .section-heading, " +
+    ".service-card, .process-card, .pricing-card, .resource-grid > a, .experience-grid > *, " +
+    ".reviews-card, .checklist-card, .contact-card, .about-founder-card, .about-panel, " +
+    ".estimator-card, .faq-grid > *, .client-access-section .site-container, .trust-grid > *"
+  );
+  if (!targets.length) return;
+  document.documentElement.classList.add("js-reveal");
+  var counts = new Map();
+  targets.forEach(function (el) {
+    var parent = el.parentElement;
+    var i = counts.get(parent) || 0;
+    counts.set(parent, i + 1);
+    el.classList.add("reveal");
+    el.style.transitionDelay = Math.min(i, 3) * 70 + "ms";
+  });
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  targets.forEach(function (el) { observer.observe(el); });
+  // Safety: never leave content hidden.
+  setTimeout(function () {
+    targets.forEach(function (el) { el.classList.add("is-visible"); });
+  }, 4000);
+})();

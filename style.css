@@ -2613,5 +2613,6 @@ p {
 /* Mobile cleanup: quicker first screen on phones */
 @media (max-width: 768px){
   .utility-bar{display:none}
-  .season-banner-inner{padding-block:8px;font-size:.92rem}
+  .season-banner-inner{padding-block:6px;font-size:.82rem;gap:4px 12px;flex-wrap:nowrap}
+  .season-banner span{display:none}
 }

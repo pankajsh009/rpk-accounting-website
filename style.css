@@ -2635,3 +2635,6 @@ p {
 }
 
 .software-logo{width:36px;height:36px;object-fit:contain;flex:none}
+
+/* Subtle scroll-reveal animations (design unchanged) */
+html.js-reveal .reveal{opacity:0;transform:translate3d(0,18px,0);transition:opacity .65s ease,transform .65s ease;will-change:opacity,transform} html.js-reveal .reveal.is-visible{opacity:1;transform:none} @media (hover:hover){.pricing-card,.process-card,.reviews-card,.checklist-card,.contact-card,.about-founder-card,.estimator-card,.software-grid li{transition:transform .25s ease,box-shadow .25s ease} body .pricing-card:hover,body .process-card:hover,body .software-grid li:hover{transform:translateY(-4px)} body .reviews-card:hover,body .checklist-card:hover,body .contact-card:hover{transform:translateY(-2px)}} @media (prefers-reduced-motion: reduce){html.js-reveal .reveal{opacity:1;transform:none;transition:none}}

@@ -2625,3 +2625,5 @@ p {
   .site-header .brand{width:104px;height:50px}
   .site-header .brand img{width:100px;height:48px}
 }
+
+.software-logo{width:36px;height:36px;object-fit:contain;flex:none}

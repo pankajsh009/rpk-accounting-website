@@ -2616,3 +2616,12 @@ p {
   .season-banner-inner{padding-block:6px;font-size:.82rem;gap:4px 12px;flex-wrap:nowrap}
   .season-banner span{display:none}
 }
+
+/* Compact mobile header + Safari marquee support */
+.software-track{-webkit-animation:software-scroll 28s linear infinite;will-change:transform}
+@-webkit-keyframes software-scroll{from{-webkit-transform:translate3d(-50%,0,0)}to{-webkit-transform:translate3d(0,0,0)}}
+@media (max-width: 768px){
+  .header-inner{min-height:0;padding-block:6px}
+  .site-header .brand{width:104px;height:50px}
+  .site-header .brand img{width:100px;height:48px}
+}

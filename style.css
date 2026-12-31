@@ -364,6 +364,10 @@ p {
   transform: scaleX(1);
 }
 
+.primary-navigation a.nav-client-login {
+  display: none;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -2019,6 +2023,10 @@ p {
 
   .header-actions .button-quiet {
     display: none;
+  }
+
+  .primary-navigation a.nav-client-login {
+    display: block;
   }
 
   .hero-grid {

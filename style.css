@@ -2576,3 +2576,16 @@ p {
   color: var(--slate);
   line-height: 1.75;
 }
+
+/* Tax season banner, reviews */
+.season-banner{background:var(--accent);color:#fff}
+.season-banner-inner{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;padding-block:10px;text-align:center}
+.season-banner p{margin:0}
+.season-banner span{opacity:.92}
+.season-banner a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.reviews-section{background:var(--surface)}
+.reviews-card{max-width:860px;margin-inline:auto;padding:clamp(36px,6vw,64px);border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--surface-soft);text-align:center}
+.reviews-stars{color:#E8A33D;font-size:2rem;letter-spacing:.18em;margin-top:14px}
+.reviews-card h2{margin-top:10px;color:var(--ink)}
+.reviews-card p{max-width:680px;margin:16px auto 0;color:var(--slate);line-height:1.75}
+.reviews-note{font-weight:600;color:var(--ink)!important}

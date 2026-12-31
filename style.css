@@ -2600,3 +2600,12 @@ p {
 .software-badge.sage{background:#00DC82;color:#0F172A}
 .software-badge.wave{background:#1B4F9C}
 .software-badge.fresh{background:#0075DD}
+
+/* Software marquee animation */
+.software-marquee{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.software-track{display:flex;gap:16px;width:max-content;animation:software-scroll 28s linear infinite}
+.software-marquee:hover .software-track{animation-play-state:paused}
+.software-track .software-grid{display:flex;gap:16px;margin:0}
+.software-track .software-grid li{white-space:nowrap}
+@keyframes software-scroll{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion: reduce){.software-track{animation:none}}

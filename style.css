@@ -2580,7 +2580,7 @@ p {
 /* Tax season banner, reviews */
 .season-banner{background:var(--accent);color:#fff}
 .season-banner-inner{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;padding-block:10px;text-align:center}
-.season-banner p{margin:0}
+.season-banner p{margin:0;color:#fff}
 .season-banner span{opacity:.92}
 .season-banner a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .reviews-section{background:var(--surface)}

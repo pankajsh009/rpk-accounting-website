@@ -287,7 +287,7 @@ p {
 .header-inner {
   display: grid;
   min-height: 92px;
-  grid-template-columns: 170px minmax(430px, 1fr) auto;
+  grid-template-columns: 204px minmax(430px, 1fr) auto;
   align-items: center;
   gap: 26px;
 }
@@ -310,13 +310,13 @@ p {
 }
 
 .site-header .brand {
-  width: 164px;
-  height: 76px;
+  width: 197px;
+  height: 91px;
 }
 
 .site-header .brand img {
-  width: 158px;
-  height: 72px;
+  width: 190px;
+  height: 86px;
 }
 
 .primary-navigation {
@@ -1999,18 +1999,18 @@ p {
 
 @media (max-width: 1180px) {
   .header-inner {
-    grid-template-columns: 150px 1fr auto;
+    grid-template-columns: 180px 1fr auto;
     gap: 18px;
   }
 
   .site-header .brand {
-    width: 146px;
-    height: 68px;
+    width: 175px;
+    height: 82px;
   }
 
   .site-header .brand img {
-    width: 140px;
-    height: 66px;
+    width: 168px;
+    height: 79px;
   }
 
   .primary-navigation {
@@ -2274,13 +2274,13 @@ p {
   }
 
   .site-header .brand {
-    width: 130px;
-    height: 64px;
+    width: 156px;
+    height: 77px;
   }
 
   .site-header .brand img {
-    width: 126px;
-    height: 62px;
+    width: 151px;
+    height: 74px;
   }
 
   .hero-grid {
@@ -2630,8 +2630,8 @@ p {
 @-webkit-keyframes software-scroll{from{-webkit-transform:translate3d(-50%,0,0)}to{-webkit-transform:translate3d(0,0,0)}}
 @media (max-width: 768px){
   .header-inner{min-height:0;padding-block:6px}
-  .site-header .brand{width:104px;height:50px}
-  .site-header .brand img{width:100px;height:48px}
+  .site-header .brand{width:125px;height:60px}
+  .site-header .brand img{width:120px;height:58px}
 }
 
 .software-logo{width:36px;height:36px;object-fit:contain;flex:none}

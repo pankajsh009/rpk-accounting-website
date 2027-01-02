@@ -87,7 +87,7 @@
         <h1>Transparent starting points. No surprise scope.</h1>
         <p>Begin with the package that fits today. We confirm the exact work, records required and final fee before starting.</p>
         <div class="page-hero-actions">
-          <a class="button button-primary" href="calculator.html">Estimate Your Fee</a>
+          <a class="button button-primary" href="#fee-estimator">Estimate Your Fee</a>
           <a class="button button-secondary" href="/#contact">Request a Quote</a>
         </div>
       </div>
@@ -143,6 +143,58 @@
       </div>
     </section>
 
+    <section class="section estimator-section" id="fee-estimator">
+      <div class="site-container estimator-grid">
+        <div class="estimator-copy">
+          <span class="section-label">Fee estimator</span>
+          <h2>Estimate your RPK preparation fee.</h2>
+          <p>Choose the service closest to your needs. This estimates RPK’s preparation fee — for your tax itself, use our <a href="calculator.html">income tax calculator</a>.</p>
+          <ul class="check-list">
+            <li><span>✓</span> No obligation</li>
+            <li><span>✓</span> Final price confirmed before work begins</li>
+            <li><span>✓</span> Complex or multi-year files quoted separately</li>
+          </ul>
+        </div>
+        <div class="estimator-card">
+          <div class="field-group">
+            <label for="service-type">What do you need help with?</label>
+            <div class="select-wrap">
+              <select id="service-type">
+                <option value="personal">Simple personal T1 return</option>
+                <option value="couple">Two simple personal T1 returns</option>
+                <option value="rental">Personal return with rental income</option>
+                <option value="self-employed">Self-employed / freelancer return</option>
+                <option value="corporate">Corporate tax or ongoing accounting</option>
+              </select>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg>
+            </div>
+          </div>
+          <div class="estimate-result" aria-live="polite">
+            <p>Your estimated starting fee</p>
+            <div class="estimate-value" id="estimate-value">$50</div>
+            <span id="estimate-note">For a straightforward personal return with standard slips.</span>
+          </div>
+          <a class="button button-primary button-full" id="estimate-cta" href="mailto:tax.rpk@gmail.com?subject=Personal%20Tax%20Consultation">Confirm My Quote</a>
+          <p class="estimator-disclaimer">Starting prices are in CAD and may change based on complexity, number of slips, bookkeeping condition and prior-year work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section">
+      <div class="site-container">
+        <div class="section-heading centered-heading">
+          <span class="section-label">What affects the fee</span>
+          <h2>A starting estimate, followed by a clear quote.</h2>
+          <p>RPK reviews the actual scope so your final price reflects the work your file requires.</p>
+        </div>
+        <div class="experience-grid">
+          <article><span class="quote-mark">01</span><h3>Your filing situation</h3><p>Rental income, self-employment, investments, corporations and multiple years can require additional schedules and review.</p></article>
+          <article><span class="quote-mark">02</span><h3>Your record condition</h3><p>Complete, organized records reduce preparation time. Catch-up bookkeeping or missing details may expand the scope.</p></article>
+          <article><span class="quote-mark">03</span><h3>Your confirmed scope</h3><p>You receive the expected fee or pricing approach before work starts, with any changes explained clearly.</p></article>
+        </div>
+      </div>
+    </section>
+
     <section class="section faq-section">
       <div class="site-container faq-grid">
         <div class="faq-heading">
@@ -165,8 +217,8 @@
             <p>Yes. SME and technology business packages can be tailored around the services and reporting frequency your business actually needs.</p>
           </details>
           <details>
-            <summary>Is the calculator showing my refund?<span></span></summary>
-            <p>No. The calculator estimates RPK’s starting preparation fee. It does not estimate your tax refund or balance owing.</p>
+            <summary>Is the fee estimator showing my refund?<span></span></summary>
+            <p>No. The fee estimator above estimates RPK’s starting preparation fee. To estimate your tax and refund, use our <a href="calculator.html">2026 income tax calculator</a>.</p>
           </details>
         </div>
       </div>
@@ -187,7 +239,7 @@
     <div class="site-container footer-grid">
       <div class="footer-brand"><a class="brand footer-logo" href="/" aria-label="RPK Accounting home"><img src="rpk-logo.png" alt="RPK Accounting"></a><p>Accounting and tax filing support for individuals, freelancers, SMEs and technology companies across Canada.</p><div class="footer-security"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3 7.8 7.5 9.5 4.5-1.7 7.5-4.9 7.5-9.5V6z"></path><path d="m8.5 12 2.2 2.2 4.8-5"></path></svg>Secure document workflow</div></div>
       <div class="footer-column"><h2>Services</h2><a href="services.html">Personal Tax</a><a href="services.html">SME &amp; Technology Accounting</a><a href="services.html">Payroll</a><a href="services.html">GST/HST</a></div>
-      <div class="footer-column"><h2>Explore</h2><a href="pricing.html">Pricing</a><a href="calculator.html">Fee Estimator</a><a href="about.html">About RPK</a><a href="resources.html">CRA Resources &amp; FAQs</a></div>
+      <div class="footer-column"><h2>Explore</h2><a href="pricing.html">Pricing</a><a href="pricing.html#fee-estimator">Fee Estimator</a><a href="about.html">About RPK</a><a href="resources.html">CRA Resources &amp; FAQs</a></div>
       <div class="footer-column footer-contact"><h2>Contact</h2><a href="tel:+16476752535">647-675-2535</a><a href="mailto:tax.rpk@gmail.com">tax.rpk@gmail.com</a><a href="https://wa.me/16476752535" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.instagram.com/rpkaccountingntax" target="_blank" rel="noopener noreferrer">Instagram @rpkaccountingntax</a><span>Based in Markham, Ontario</span></div>
     </div>
     <div class="site-container footer-bottom"><p>© <span id="current-year">2026</span> RPK Accounting &amp; Tax Filing Services. All rights reserved.</p><p>General information only. Services and pricing are subject to engagement terms and file review.</p></div>
